@@ -1,16 +1,15 @@
-## Hi there 👋
+# Yo, I'm Shenita-Livingston70 🪐
 
-<!--
-**Shenita-Livingston70/Shenita-Livingston70** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · Swift & iOS
 
-Here are some ideas to get you started:
+> Hi there! I'm a graphics programmer who enjoys fermentation. Working mostly in Julia. Writing more SQL. 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Rust & Linux, Swift, TypeScript, Python & Django, Scala
+- Enjoys bug bounties
+- Trying to keep the plants alive
+- 🗣️ Learning German & Latvian
+- ⚡ Into gardening and film photography
+
+---
+
+_Stay hungry, stay foolish. — Stewart Brand_
